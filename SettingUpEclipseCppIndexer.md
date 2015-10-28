@@ -1,0 +1,18 @@
+Usually the indexer doesn't find a ton of headers and symbols. After these few steps the indexer should work much better.
+
+1. Window->Preferences->C/C++->Build->Environment
+
+Define NDK_HOME and OVR_MOBILE_SDK that point to your NDK directory and your Oculus Mobile SDK directory respectively.
+
+2. Framework's Project Properties->C/C++ General->Preprocessor Include Paths
+
+In the "Entries" tab select "CDT User Setting Entries" and add these:
+${NDK_HOME}/sources/cxx-stl/gnu-libstdc++/4.8/include/ (check "Contains system headers")
+${NDK_HOME}/platforms/android-19/arch-arm/usr/include/ (check "Contains system headers")
+${OVR_MOBILE_SDK}/VrAppFramework/Include/
+${OVR_MOBILE_SDK}/VrAppSupport/VrModel/Src/
+${OVR_MOBILE_SDK}/VrApi/Include
+
+In the "Providers" tab check only these two:
+"CDT User Setting Entries"
+"CDT GCC Built-in Compiler Settings"
