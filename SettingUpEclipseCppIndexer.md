@@ -13,8 +13,12 @@ ${NDK_HOME}/platforms/android-19/arch-arm/usr/include/ (check "Contains system h
 ${OVR_MOBILE_SDK}/VrAppFramework/Include/
 ${OVR_MOBILE_SDK}/VrAppSupport/VrModel/Src/
 ${OVR_MOBILE_SDK}/VrApi/Include
+${OVR_MOBILE_SDK}/LibOVRKernel/Src/
 ```
 
 In the "Providers" tab check only these two:
 "CDT User Setting Entries"
 "CDT GCC Built-in Compiler Settings"
+
+
+It is possible that Eclipse might require a restart before things start to work. It might even take manually removing all the index files (<workspace_directory>/.metadata/.plugins/org.eclipse.cdt.core/*.pdom).
