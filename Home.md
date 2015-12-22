@@ -13,3 +13,7 @@ Then, run the following command to record video
 adb shell screenrecord /sdcard/example.mp4
 
 ```
+After recording, please remove the configuration file to restore front-buffer rendering
+```
+adb shell "rm /sdcard/.oculusprefs"
+```
