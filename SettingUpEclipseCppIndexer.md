@@ -17,6 +17,8 @@ ${OVR_MOBILE_SDK}/LibOVRKernel/Src/
 ${OVR_MOBILE_SDK}/LibOVRKernel/Include/
 ```
 
+Note: Make sure that the path dropdown option is set to "File System Path" when adding the entries above.
+
 In the "Providers" tab check only these two:
 "CDT User Setting Entries"
 "CDT GCC Built-in Compiler Settings"
