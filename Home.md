@@ -4,6 +4,10 @@ Welcome to the GearVRf wiki!
 
 ## FAQ
 ### How to capture video for GVRf application in stereo mode?
+Oculus now has a way of doing this:
+https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-testing-capture/
+
+An alternate way, without generating an mp4 every time is the following:
 First, run the following command to disable front-buffer rendering
 ```
 adb shell "echo dev_enableCapture 1 dev_frontbuffer 0 > /sdcard/.oculusprefs"
