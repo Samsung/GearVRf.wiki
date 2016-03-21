@@ -1,3 +1,5 @@
+_These instructions work for Eclipse Mars only._
+
 Usually the indexer doesn't find a ton of headers and symbols. After these few steps the indexer should work much better.
 
 1. Window->Preferences->C/C++->Build->Environment
