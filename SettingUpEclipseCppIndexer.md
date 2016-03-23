@@ -29,4 +29,4 @@ In the "Providers" tab check only these two:
 It is possible that Eclipse might require a restart before things start to work. It might even take manually removing all the index files (<workspace_directory>/.metadata/.plugins/org.eclipse.cdt.core/*.pdom).
 
 --
-Also goto Window->Preferences->C/C++->Build->Settings, choose the Discovery tab; select "CDT GCC Built-in Compiler Settings  [Shared]". Look below and add "-std=c++11" to the "Command to get compiler specs".
+Also goto Window->Preferences->C/C++->Build->Settings, choose the Discovery tab; select "CDT GCC Built-in Compiler Settings  [Shared]". Look below and add _-std=c++11_ to the "Command to get compiler specs".
