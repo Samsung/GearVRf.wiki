@@ -1,6 +1,7 @@
 Welcome to the GearVRf wiki!
 
 [SettingUpEclipseCppIndexer](SettingUpEclipseCppIndexer)
+[Lua](Lua)
 
 ## FAQ
 ### How to capture video for GVRf application in stereo mode?
