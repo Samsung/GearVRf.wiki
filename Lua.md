@@ -1,0 +1,1 @@
+Jnlua is built from https://github.com/danke-sra/jnlua-android
