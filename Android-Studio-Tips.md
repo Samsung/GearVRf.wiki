@@ -1,0 +1,1 @@
+You can set OVR_MOBILE_SDK in Settings->Path Variables to point to wherever you have the Oculus Mobile SDK installed. The build will pick that up and use it instead of the default.
