@@ -4,6 +4,8 @@ Welcome to the GearVRf wiki!
 
 [Lua](Lua)
 
+[Android Studio Tips](Android Studio Tips)
+
 ## FAQ
 ### How to capture video for GVRf application in stereo mode?
 Oculus now has a way of doing this:
