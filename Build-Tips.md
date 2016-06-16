@@ -1,0 +1,1 @@
+You can set OVR_MOBILE_SDK and ANDROID_NDK_HOME in either the global gradle.properties or the project one. This will allow to not use the hard-coded OVR_MOBILE_SDK location mentioned in the documentation. It will also let you ndk-build without having to resort to exporting all those environment variables mentioned in the documentation.
