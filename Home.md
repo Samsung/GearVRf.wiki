@@ -4,7 +4,7 @@ Welcome to the GearVRf wiki!
 
 [Lua](Lua)
 
-[Android Studio Tips](Android Studio Tips)
+[Build Tips](Build Tips)
 
 ## FAQ
 ### How to capture video for GVRf application in stereo mode?
