@@ -10,7 +10,7 @@ Define NDK_HOME and OVR_MOBILE_SDK that point to your NDK directory and your Ocu
 
 In the "Entries" tab select "CDT User Setting Entries" and add these:
 ```
-${NDK_HOME}/sources/cxx-stl/gnu-libstdc++/4.8/include/ (check "Contains system headers")
+${NDK_HOME}/sources/cxx-stl/gnu-libstdc++/4.9/include/ (check "Contains system headers")
 ${NDK_HOME}/platforms/android-19/arch-arm/usr/include/ (check "Contains system headers")
 ${OVR_MOBILE_SDK}/VrAppFramework/Include/
 ${OVR_MOBILE_SDK}/VrAppSupport/VrModel/Src/
