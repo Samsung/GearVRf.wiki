@@ -6,6 +6,8 @@ Welcome to the GearVRf wiki!
 
 [Build Tips](Build Tips)
 
+[Q&A](Q&A)
+
 ## FAQ
 ### How to capture video for GVRf application in stereo mode?
 Oculus now has a way of doing this:
