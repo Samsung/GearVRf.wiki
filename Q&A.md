@@ -20,3 +20,10 @@ GearVRF will render objects in ascending rendering order so the background will 
 Short answer: No.
 
 Long answer: It would likely be somewhat painful to do. Oculus only provides 32bit arm libraries. Which means you would need to set up an arm emulator (rather than an x86 one). In that emulator, we would detect the oculus service is not on the system and fall back to daydream. However, in our experience, running an arm emulator is horrifically slow, especially for anything GL related. It's best to stick with a physical phone for development.
+
+**4. I am using Windows, trying to build the framework and getting weird errors. Like this one:**
+```
+...\GearVRf\GVRf\Framework\framework\..\backend_oculus/src/main/jni/util/configuration_helper.cpp:235:1: fatal error: opening dependency file ./obj/local/armeabi-v7a/objs/...\GearVRf\GVRf\Framework\framework\..\backend_oculus/src/main/jni/util/configuration_helper.o.d: No such file or directory
+```
+
+Your paths might be too long. Try moving the framework to C:\ and build again.
