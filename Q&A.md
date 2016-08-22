@@ -27,3 +27,7 @@ Long answer: It would likely be somewhat painful to do. Oculus only provides 32b
 ```
 
 Your paths might be too long. Try moving the framework to C:\ and build again.
+
+**5. I want to inflate and show an Android view. Can I do that?**
+
+Yes. The gvr-renderableview shows how to do that.
