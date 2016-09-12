@@ -35,3 +35,8 @@ Yes. The gvr-renderableview shows how to do that.
 **6. I want to use ExoPlayer instead of MediaPlayer for video playback. Can I do this?**
 
 Yes. See the gvr-360video sample. It lets you use either. Set the USE_EXO_PLAYER flag in Minimal360VideoActivity.java.
+
+**7. How can I create a mixed VR android app and launching VR Mode later, by clicking a button for example?
+I need to create an activity visualized in normal mode for settings and later launch a VR mode, showing the "you need gear vr" screen if you have not attached it.**
+
+Unfortunately this is not supported. Apps get marked as "vr" not individual activities. Which means the prompt will show when you try to launch your "normal" activity. This is not a gvrf limitation.
