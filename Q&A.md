@@ -31,3 +31,7 @@ Your paths might be too long. Try moving the framework to C:\ and build again.
 **5. I want to inflate and show an Android view. Can I do that?**
 
 Yes. The gvr-renderableview shows how to do that.
+
+**6. I want to use ExoPlayer instead of MediaPlayer for video playback. Can I do this?**
+
+Yes. See the gvr-360video sample. It lets you use either. Set the USE_EXO_PLAYER flag in Minimal360VideoActivity.java.
