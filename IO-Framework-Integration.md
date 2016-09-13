@@ -89,7 +89,7 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
     devices.add(device1);
     devices.add(device2);
     ````
-11. Finally in the settings.xml file(GearVRf-Demos/gvr-3dcursor-simple/app/src/main/assets/settings.xml) modify the <io> tag to use the new device:
+11. Finally in the settings.xml file(`GearVRf-Demos/gvr-3dcursor-simple/app/src/main/assets/settings.xml`) modify the <io> tag to use the new device:
 
     ````
        <cursor name="Left Cursor"
