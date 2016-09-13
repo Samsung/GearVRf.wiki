@@ -26,7 +26,7 @@ ProductId: 5678
 ````
 
 1. First make a copy of the io_template folder from the GVRf Extensions folder:
-GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extensions/3DCursor/IODevices/xyz_company
+`GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extensions/3DCursor/IODevices/xyz_company`
 
 2. In the folder xyz_company, modify the vendor_info.txt file to match your device. This readable text file makes it easy for app developers to add this IO device to their settings.xml.
  ````
