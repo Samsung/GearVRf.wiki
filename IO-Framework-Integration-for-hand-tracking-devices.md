@@ -74,11 +74,11 @@ ProductId: 5678
 
 9. Next, add the following line to build.gradle file for the app:
    ````
-	dependencies {
-	   compile fileTree(include: ['*.jar'], dir: 'libs')
-	   compile project(':3DCursorLibrary')
-	   compile project(':IODevices:xyz_company')
-	}
+   dependencies {
+        compile fileTree(include: ['*.jar'], dir: 'libs')
+        compile(name:'3DCursorLibrary-debug', ext:'aar')
+        compile project(':IODevices:xyz')
+   }
    ````
    Again hit sync now on Android Studio.
 
