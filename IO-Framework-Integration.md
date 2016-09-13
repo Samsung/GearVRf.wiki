@@ -53,7 +53,7 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
            "IODevices/xyz_company")
    ````
 
-   Hit “Sync Now” on Android Studio. The new folder should appear as an Android Studio module.
+   Make sure that the path to the IO device module is correct. Next, hit “Sync Now” on Android Studio. The new folder should appear as an Android Studio module.
 
 5. Now rename the TemplateDevice.java class (which can be found in the newly added module "xyz_company") to XYZDevice.java
 
