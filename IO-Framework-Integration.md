@@ -142,7 +142,7 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
 2. Change the package name for the newly created module:
    `com.sample.template -> com.sample.xyz`
 
-3. Add a close call to CursorScript.java inside close():
+3. Add a close call to CursorMain.java inside close():
    ````
    device1.close();
    device2.close();
