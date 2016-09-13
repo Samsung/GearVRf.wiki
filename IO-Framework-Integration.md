@@ -148,7 +148,6 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
    device2.close();
    ````
 
-4. To test the app, add the oculus signature of the phone to asset folder. The oculus signature can be obtained here:
-a. https://developer.oculus.com/osig/
+4. To test the app, add the oculus signature of the phone to asset folder. The oculus signature can be obtained here: https://developer.oculus.com/osig/
 
 5. The same integration can be tested using the [3d cursor sample](https://github.com/gearvrf/GearVRf-Demos/tree/master/gvr-3dcursor) as well.
