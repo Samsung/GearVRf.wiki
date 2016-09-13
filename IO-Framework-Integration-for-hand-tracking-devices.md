@@ -64,7 +64,9 @@ ProductId: 5678
    private static final String VENDOR_NAME = "XYZ Company";
    ````
 
-7. In order to move the cursor make sure to call the setPosition(float x, float y, float z) call in the class to feed x , y and z values to the cursor, in our case we feed the position values from the TIP joint of the INDEX finger.  You can assume a fixed coordinate system while generating the x, y and z values. 
+7. The template device feeds mock position values from the native layer to the hand model. Update the HandTemplateDevice class to translate input events from your input sensor to values for the hand model created by the template (look at the processData() method). Next, in order to move the cursor make sure to call the setPosition(float x, float y, float z) call in the class to feed x, y and z values to the cursor (here we manipulate the cursor using the position values from the TIP joint of the INDEX finger).
+
+   You can assume a fixed coordinate system while generating the x, y and z values. 
 
    * Button presses can be fed using setKeyEvent(KeyEvent keyEvent). 
    * Rotation values can be provided using the setRotation(float x, float x, float y, float z).
