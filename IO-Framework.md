@@ -111,22 +111,27 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
 ## Post Integration Steps (Optional):
 
 1. Rename the ndk module name and the cpp file to match the newly added device:
-a. template_device.cpp -> xyz_device.cpp
-b. In TemplateDevice.java:
-static {
-System.loadLibrary("xyz_device");
-    }
-c. In the module’s build.gradle:
-moduleName = "xyz_device"
+
+   * template_device.cpp -> xyz_device.cpp
+   * In TemplateDevice.java:
+      ````
+      static {
+      System.loadLibrary("xyz_device");
+      }
+      ````
+   * In the module’s build.gradle:
+      `moduleName = "xyz_device"`
 
 2. Change the package name for the newly created module:
-a. com.sample.template -> com.sample.xyz
+   `com.sample.template -> com.sample.xyz`
 
 
 
 3. Add a close call to CursorScript.java inside close():
-       device1.close();
+   ````
+   device1.close();
    device2.close();
+   ````
 
 4. To test the app, add the oculus signature of the phone to asset folder. The oculus signature can be obtained here:
 a. https://developer.oculus.com/osig/
