@@ -2,7 +2,7 @@
 
 ## Pre-requisites:
 
-* A stable version of Android Studio. The library and the sample app have been tested on version 2.1.1.
+* A stable version of Android Studio. The library and the sample app have been tested on version 2.1.3.
 * For devices with a native library the template device has been tested with ndk version r10e.
 
 ## Instructions:
@@ -43,7 +43,7 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
    vendorName="XYZ Company"
 ````
 
-3. Open Android Studio and select the gvr-3dcursor project from the demo app repository [3d cursor sample](https://github.com/gearvrf/GearVRf-Demos/tree/master/gvr-3dcursor)
+3. Open Android Studio and select the gvr-3dcursor-simple project from the demo app repository [3d cursor simple sample](https://github.com/gearvrf/GearVRf-Demos/tree/master/gvr-3dcursor-simple)
 
 4. Next, add the following line to the end of the settings.gradle file
 
@@ -61,15 +61,16 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
    ````
    private static final int VENDOR_ID = 1234;
    private static final int PRODUCT_ID = 5678;
-   private static final String VENDOR_NAME = "Template Company";
+   private static final String VENDOR_NAME = "XYZ Company";
    ````
 
 7. In order to move the cursor make sure to call the setPosition(float x, float y, float z) call in the class to feed x , y and z values to the cursor.  You can assume a fixed coordinate system while generating the x, y and z values.
 
    * Button presses can be fed using setKeyEvent(KeyEvent keyEvent). 
+   * Rotation values can be provided using the setRotation(float x, float x, float y, float z).
    * For convenience we have included a native file (template_device.cpp) to generate setPosition() and keyEvents() for the Java class. Use it if required.
 
-8. When the device has been initialized make use of the setConnected(true) method to let the framework know that the device is ready. This is followed by setConnected(false) on de-initialization.
+8. When the device has been initialized make use of the setConnected(true) method to let the framework know that the device is ready. This is followed by setConnected(false) on de-initialization. 
 
 9. Next, add the following line to build.gradle file for the app:
    ````
@@ -79,34 +80,50 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
 	   compile project(':IODevices:xyz_company')
 	}
    ````
-   Again hit sync now on android studio.
+   Again hit sync now on Android Studio.
 
 10. Now in the app module add the following lines inside onInit() method of CursorMain.java. Note that the second argument for the constructor is the deviceId:
     ````
-    TemplateDevice device1 = new TemplateDevice(gvrContext, "xyz_1");
-    TemplateDevice device2 = new TemplateDevice(gvrContext, "xyz_2");
+    XYZDevice device1 = new XYZDevice(gvrContext, "xyz_1");
+    XYZDevice device2 = new XYZDevice(gvrContext, "xyz_2");
     devices.add(device1);
     devices.add(device2);
     ````
-11. Finally in the settings.xml file(GearVRf-Demos/gvr-3dcursor/app/src/main/assets/settings.xml) modify the <io> tag to use the new device:
+11. Finally in the settings.xml file(GearVRf-Demos/gvr-3dcursor-simple/app/src/main/assets/settings.xml) modify the <io> tag to use the new device:
 
     ````
-    <io deviceId="xyz_1"
-        priority="1"
-        productId="5678"
-        vendorId="1234"/>
-    ````
-    Additionally, make sure that the active tag on the cursor is “yes” if multiple cursor objects are required:
-
-    ````
-    <cursor name="Left Cursor"
+       <cursor name="Left Cursor"
             active="yes"
             position="center"
             themeId="crystal_sphere"
             type="object">
+      
+        <io deviceId="xyz_1"
+            priority="2"
+            productId="5678"
+            vendorId="1234"/>
+    </cursor>
+    <cursor name="Right Cursor"
+            active="yes"
+            position="center"
+            themeId="crystal_sphere"
+            type="object">
+    
+        <io deviceId="xyz_2"
+            priority="2"
+            productId="5678"
+            vendorId="1234"/>
+    </cursor>
     ````
+    Additionally, make sure that the active tag on any remaining cursors is “no” if you do not want them to show up in your application.
 
-12. Make sure to uninstall the existing app from your device before testing with your changes. This ensures that the app uses the new settings.xml file and not a previous version saved on the device.
+    ````
+    <cursor name="Left Cursor"
+            active="no"
+            position="center"
+            themeId="crystal_sphere"
+            type="object">
+    ````
 
 ## Post Integration Steps (Optional):
 
@@ -125,8 +142,6 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
 2. Change the package name for the newly created module:
    `com.sample.template -> com.sample.xyz`
 
-
-
 3. Add a close call to CursorScript.java inside close():
    ````
    device1.close();
@@ -135,3 +150,5 @@ GearVRf/GVRf/Extensions/3DCursor/IODevices/io_template -> GearVRf/GVRf/Extension
 
 4. To test the app, add the oculus signature of the phone to asset folder. The oculus signature can be obtained here:
 a. https://developer.oculus.com/osig/
+
+5. The same integration can be tested using the [3d cursor sample](https://github.com/gearvrf/GearVRf-Demos/tree/master/gvr-3dcursor) as well.
