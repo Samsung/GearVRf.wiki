@@ -40,3 +40,12 @@ Yes. See the gvr-360video sample. It lets you use either. Set the USE_EXO_PLAYER
 I need to create an activity visualized in normal mode for settings and later launch a VR mode, showing the "you need gear vr" screen if you have not attached it.**
 
 Unfortunately this is not supported. Apps get marked as "vr" not individual activities. Which means the prompt will show when you try to launch your "normal" activity. This is not a gvrf limitation.
+
+**8. Trying to build a sample but I get the following error:**
+```
+What went wrong:
+Execution failed for task ':app:transformClassesWithDexForDebug'.
+> com.android.build.api.transform.TransformException: com.android.ide.common.process.ProcessException: java.util.concurrent.ExecutionException: com.android.dex.DexException: Multiple dex files define Lcom/oculus/systemutils/BuildConfig;
+```
+
+Most likely you still have VrApi.jar and SystemUtils.jar under the framework module (GearVRf/GVRf/Framework/framework/src/main/libs/). Please remove them from there, clean and build.
