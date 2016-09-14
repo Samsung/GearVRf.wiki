@@ -7,7 +7,7 @@
 
 ## Instructions:
 
-Download and set up [GearVRf](http://gearvrf.org/bin/view/GearVRfDeveloperGuide/GearVRfDevGuide200Start#BuildInstruct)
+Download and set up [GearVRf](http://gearvrf.org/bin/view/GearVRfDeveloperGuide/GearVRfDevGuide200Start#BuildInstruct) and the [3D Cursor Library](https://github.com/Samsung/GearVRf/tree/master/GVRf/Extensions/3DCursor)
 
 After setting up the framework, download the repository with the demo apps (link below):
 
