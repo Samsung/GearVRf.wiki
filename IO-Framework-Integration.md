@@ -7,12 +7,29 @@
 
 ## Instructions:
 
-Download and set up [GearVRf](http://gearvrf.org/bin/view/GearVRfDeveloperGuide/GearVRfDevGuide200Start#BuildInstruct) and the [3D Cursor Library](https://github.com/Samsung/GearVRf/tree/master/GVRf/Extensions/3DCursor)
+### Setting up the Application
 
-After setting up the framework, download the repository with the demo apps (link below):
+* Download the following "aar" files from [here](https://github.com/Samsung/GearVRf/releases/tag/nightly_build) and rename them as below:
+   * `3DCursorLibrary-debug-XX-XX-XXXX.aar -> 3DCursorLibrary-debug.aar`
+   * `backend_oculus-releaseToGitHub-XX-XX-XXXX.aar -> backend_debug.aar`
+   * `framework-releaseToGitHub-XX-XX-XXXX.aar -> framework-debug.aar`
+   * `GearWearIoDevice-debug-XX-XX-XXXX.aar -> GearWearIoDevice-debug.aar`
+   * `gearwearlibrary-debug-XX-XX-XXXX.aar -> gearwearlibrary-debug-.aar`
 
-* https://github.com/gearvrf/GearVRf-Demos
+* Download the repository with the demo apps (link below):
+   * https://github.com/gearvrf/GearVRf-Demos
 
+* Copy the downloaded aar files to the following location:
+`GearVRf-Demos/gearvrf-libs/`
+
+* Download the [Oculus Mobile SDK 1.0.3](https://developer.oculus.com/downloads/mobile/1.0.3/Oculus_Mobile_SDK/) and copy the necessary files to the application (create the necessary missing folders):
+````
+ovr_sdk_mobile/VrApi/Libs/Android/VrApi.jar to /app/libs/VrApi.jar
+ovr_sdk_mobile/VrAppSupport/SystemUtils/Libs/Android/SystemUtils.jar to app/libs/SystemUtils.jar
+ovr_sdk_mobile/VrApi/Libs/Android/armeabi-v7a/libvrapi.so to app/src/main/jniLibs/armeabi-v7a/libvrapi.so
+```
+
+### Integration
 To make it easy to integrate we have placed tags with _VENDOR_TODO_ throughout the code (in both the framework and the sample app) for lines that needs changing.  You can easily locate all such files using:
 
 `$ grep -rnw "_VENDOR_TODO_" .`
@@ -151,3 +168,5 @@ ProductId: 5678
 4. To test the app, add the oculus signature of the phone to asset folder. The oculus signature can be obtained here: https://developer.oculus.com/osig/
 
 5. The same integration can be tested using the [3d cursor sample](https://github.com/gearvrf/GearVRf-Demos/tree/master/gvr-3dcursor) as well.
+
+
