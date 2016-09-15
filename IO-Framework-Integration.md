@@ -23,6 +23,8 @@
 * Copy the downloaded aar files to the following location:
 `GearVRf-Demos/gearvrf-libs/`
 
+* Open Android Studio and select the gvr-3dcursor-simple project from the demo app repository [3d cursor simple sample](https://github.com/gearvrf/GearVRf-Demos/tree/master/gvr-3dcursor-simple) 
+
 * Download the [Oculus Mobile SDK 1.0.3](https://developer.oculus.com/downloads/mobile/1.0.3/Oculus_Mobile_SDK/) and copy the necessary files to the application (create the necessary missing folders):
 ````
 ovr_sdk_mobile/VrApi/Libs/Android/VrApi.jar to /app/libs/VrApi.jar
@@ -60,10 +62,7 @@ ProductId: 5678
    productId="5678"
    vendorName="XYZ Company"
 ````
-
-3. Open Android Studio and select the gvr-3dcursor-simple project from the demo app repository [3d cursor simple sample](https://github.com/gearvrf/GearVRf-Demos/tree/master/gvr-3dcursor-simple)
-
-4. Next, add the following line to the end of the settings.gradle file
+3. Next, add the following line to the end of the settings.gradle file
 
    ````
    include ':IODevices:xyz_company' 
@@ -73,24 +72,24 @@ ProductId: 5678
 
    Make sure that the path to the IO device module is correct. Next, hit “Sync Now” on Android Studio. The new folder should appear as an Android Studio module.
 
-5. Now rename the TemplateDevice.java class (which can be found in the newly added module "xyz_company") to XYZDevice.java
+4. Now rename the TemplateDevice.java class (which can be found in the newly added module "xyz_company") to XYZDevice.java
 
-6. Change the java class to match the information provided in the vendor_info.txt file (updated in step 2):
+5. Change the java class to match the information provided in the vendor_info.txt file (updated in step 2):
    ````
    private static final int VENDOR_ID = 1234;
    private static final int PRODUCT_ID = 5678;
    private static final String VENDOR_NAME = "XYZ Company";
    ````
 
-7. In order to move the cursor make sure to call the setPosition(float x, float y, float z) call in the class to feed x , y and z values to the cursor.  You can assume a fixed coordinate system while generating the x, y and z values.
+6. In order to move the cursor make sure to call the setPosition(float x, float y, float z) call in the class to feed x , y and z values to the cursor.  You can assume a fixed coordinate system while generating the x, y and z values.
 
    * Button presses can be fed using setKeyEvent(KeyEvent keyEvent). 
    * Rotation values can be provided using the setRotation(float x, float x, float y, float z).
    * For convenience we have included a native file (template_device.cpp) to generate setPosition() and keyEvents() for the Java class. Use it if required.
 
-8. When the device has been initialized make use of the setConnected(true) method to let the framework know that the device is ready. This is followed by setConnected(false) on de-initialization. 
+7. When the device has been initialized make use of the setConnected(true) method to let the framework know that the device is ready. This is followed by setConnected(false) on de-initialization. 
 
-9. Next, add the following line to build.gradle file for the app:
+8. Next, add the following line to build.gradle file for the app:
    ````
    dependencies {
         compile fileTree(include: ['*.jar'], dir: 'libs')
@@ -100,14 +99,14 @@ ProductId: 5678
    ````
    Again hit sync now on Android Studio.
 
-10. Now in the app module add the following lines inside onInit() method of CursorMain.java. Note that the second argument for the constructor is the deviceId:
+9. Now in the app module add the following lines inside onInit() method of CursorMain.java. Note that the second argument for the constructor is the deviceId:
     ````
     XYZDevice device1 = new XYZDevice(gvrContext, "xyz_1");
     XYZDevice device2 = new XYZDevice(gvrContext, "xyz_2");
     devices.add(device1);
     devices.add(device2);
     ````
-11. Finally in the settings.xml file(`GearVRf-Demos/gvr-3dcursor-simple/app/src/main/assets/settings.xml`) modify the <io> tag to use the new device:
+10. Finally in the settings.xml file(`GearVRf-Demos/gvr-3dcursor-simple/app/src/main/assets/settings.xml`) modify the <io> tag to use the new device:
 
     ````
        <cursor name="Left Cursor"
