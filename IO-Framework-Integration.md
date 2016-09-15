@@ -16,7 +16,8 @@
    * `GearWearIoDevice-debug-XX-XX-XXXX.aar -> GearWearIoDevice-debug.aar`
    * `gearwearlibrary-debug-XX-XX-XXXX.aar -> gearwearlibrary-debug-.aar`
 
-* Download the repository with the demo apps (link below):
+* Download the GVRf repository along with the demo apps (links below):
+   * https://github.com/Samsung/GearVRf
    * https://github.com/gearvrf/GearVRf-Demos
 
 * Copy the downloaded aar files to the following location:
