@@ -49,3 +49,13 @@ Execution failed for task ':app:transformClassesWithDexForDebug'.
 ```
 
 Most likely you still have VrApi.jar and SystemUtils.jar under the framework module (GearVRf/GVRf/Framework/framework/src/main/libs/). Please remove them from there, clean and build.
+
+**9. I am using Linux and getting a strange aapt error during the build. Something like ``java.io.IOException: Cannot run program "<some-path>/aapt": error=2, No such file or directory**
+
+You might be missing support for executing 32bit binaries and/or libraries aapt depends on. Please run the following:
+```
+sudo dpkg --add-architecture i386
+sudo apt-get update
+sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386
+sudo apt-get install zlib1g:i386
+```
