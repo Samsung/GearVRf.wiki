@@ -59,3 +59,7 @@ sudo apt-get update
 sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386
 sudo apt-get install zlib1g:i386
 ```
+
+**10. Is there support for the Oculus Platform SDK?**
+
+Yes, the entitlement check is supported. Go to GVRf/Extensions/. There is a platformsdk_support module. To build it run ``./gradlew -Pplatformsdk_support=true platformsdk_support:assembleDebug``. Checkout the javadoc in PlatformEntitlementCheck.java. Have been verified to work with Platform SDK versions 1.6, 1.7 and 1.8.
