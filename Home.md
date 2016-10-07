@@ -1,5 +1,7 @@
 Welcome to the GearVRf wiki!
 
+[Entitlement Check using GVRF](Entitlement-Check-using-GVRF)
+
 [IO Framework](IO-Framework)
 
 [SettingUpEclipseCppIndexer](SettingUpEclipseCppIndexer)
