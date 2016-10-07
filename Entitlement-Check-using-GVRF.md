@@ -57,4 +57,4 @@
 
 11. Next, make sure your phone is connected to the Internet and the Developer mode is turned off. Insert the phone into the headset and launch Oculus home. Your app should now show up under library, go ahead and launch the app.
 
-12. Finally, running your app (even in developer mode) should result in an onSuccess() when performing the entitlement check.
+12. Finally, running your app(even in developer mode) should result in an onSuccess() when performing the entitlement check.
