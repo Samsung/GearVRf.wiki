@@ -3,7 +3,7 @@
 1. Download the oculus platform sdk https://developer3.oculus.com/downloads/platform/1.8.0/Oculus_Platform_SDK/. The current version has been tested with version 1.8.0.
 
 2. Next open GearVRf/GVRf/Extensions/gradle.properties and add the path to the SDK downloaded in step 1.
-`OVR_PLATFORM_SDK=/home/r.rudradevan/myGVRf/GearVRf/OVRPlatformSDK_v1.8.0/`
+`OVR_PLATFORM_SDK=/home/user/GearVRf/OVRPlatformSDK_v1.8.0/`
 
 3. Go to GearVRf/GVRf/Extensions/ and execute 
 `./gradlew -Pplatformsdk_support=true platformsdk_support:assembleDebug`
