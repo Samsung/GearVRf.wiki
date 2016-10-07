@@ -43,7 +43,7 @@
    ````
 
 
-7. From the [Oculus Dashboard](https://dashboard.oculus.com/) create a new app and update the API call above to use the provided app id.
+7. Go to the [Oculus Dashboard](https://dashboard.oculus.com/) and create a new app. Update the API call above to use the provided app id.
 
 8. Make sure your app matches the Oculus manifest requirements :
 
