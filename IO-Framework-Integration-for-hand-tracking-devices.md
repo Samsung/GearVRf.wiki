@@ -85,7 +85,7 @@ ProductId: 5678
    You can assume a fixed coordinate system while generating the x, y and z values. 
 
    * Button presses can be fed using setKeyEvent(KeyEvent keyEvent). 
-   * Rotation values can be provided using the setRotation(float x, float x, float y, float z).
+   * Rotation values can be provided using the setRotation(float w, float x, float y, float z).
    * For convenience we have included a native file (template_hand_device.cpp) to generate hand tracking events for the Java classes. Use it if required.
 
 7. When the device has been initialized make use of the setConnected(true) method to let the framework know that the device is ready. This is followed by setConnected(false) on de-initialization. The corresponding calls can be made in the HandIODevice class.
