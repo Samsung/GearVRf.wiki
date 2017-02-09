@@ -63,3 +63,7 @@ sudo apt-get install zlib1g:i386
 **10. Is there support for the Oculus Platform SDK?**
 
 Yes, the entitlement check is supported. Go to GVRf/Extensions/. There is a platformsdk_support module. To build it run ``./gradlew -Pplatformsdk_support=true platformsdk_support:assembleDebug``. Checkout the javadoc in PlatformEntitlementCheck.java. Have been verified to work with Platform SDK versions 1.6, 1.7 and 1.8. For further information see https://github.com/Samsung/GearVRf/wiki/Entitlement-Check-using-GVRF.
+
+**11. Is there any way to play youtube video from url?**
+
+Yes. See https://github.com/Samsung/GearVRf/issues/1033#issuecomment-278244683
