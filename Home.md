@@ -4,8 +4,6 @@ Welcome to the GearVRf wiki!
 
 [IO Framework](IO-Framework)
 
-[SettingUpEclipseCppIndexer](SettingUpEclipseCppIndexer)
-
 [Lua](Lua)
 
 [Build Tips](Build Tips)
