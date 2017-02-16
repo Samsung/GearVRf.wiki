@@ -67,3 +67,23 @@ Yes, the entitlement check is supported. Go to GVRf/Extensions/. There is a plat
 **11. Is there any way to play youtube video from url?**
 
 Yes. See https://github.com/Samsung/GearVRf/issues/1033#issuecomment-278244683
+
+**12. I am trying to use GVRF on a Google Pixel phone and I get this exception:**
+```
+02-15 19:53:15.697 23156-23156/? E/AndroidRuntime: FATAL EXCEPTION: main
+Process: pl.lynx.daydream.test, PID: 23156
+java.lang.UnsatisfiedLinkError: dalvik.system.PathClassLoader[DexPathList[[zip file "/data/app/pl.lynx.daydream.test-2/base.apk"],nativeLibraryDirectories=[/data/app/pl.lynx.daydream.test-2/lib/arm64, /system/fake-libs64, /data/app/pl.lynx.daydream.test-2/base.apk!/lib/arm64-v8a, /system/lib64, /vendor/lib64]]] couldn't find "libgvrf.so"
+```
+
+Daydream has 64bit binaries but we do not. In your app's gradle file you need to add this:
+
+```
+android {
+
+    // ignore the x86 and arm-v8 files from the google vr libraries
+    packagingOptions {
+        exclude 'lib/x86/libgvr.so'
+        exclude 'lib/arm64-v8a/libgvr.so'
+    }
+}
+```
