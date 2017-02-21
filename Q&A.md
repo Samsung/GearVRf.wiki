@@ -93,3 +93,7 @@ android {
 The master branch is subject to frequent improvements. We push updated framework snapshots to the maven repo we use but due to the gradle's caching you are most likely using outdated snapshot. Please pass the ``--refresh-dependencies`` argument to gradlew if you are building from the command line. Or you can just delete the gradle cache via ``rm -rf ~/.gradle/caches/``.
 
 Alternatively you could use the 3.1 branch which is stable. After cloning the demos repo switch to the release_v3.1 branch.
+
+**14. I am building an app from scratch. How do I add support for GVRF to my app? What are the minimum dependencies?**
+
+We have a bare-bones project that can serve as a reference. See https://github.com/gearvrf/GearVRf-Demos/tree/master/template/GVRFApplication.
