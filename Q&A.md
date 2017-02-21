@@ -87,3 +87,9 @@ android {
     }
 }
 ```
+
+**13. I used to build the demos from the GearVRf-Demos repo just fine. Suddenly I am getting errors. What happened?**
+
+The master branch is subject to frequent improvements. We push updated framework snapshots to the maven repo we use but due to the gradle's caching you are most likely using outdated snapshot. Please pass the ``--refresh-dependencies`` argument to gradlew if you are building from the command line. Or you can just delete the gradle cache via ``rm -rf ~/.gradle/caches/``.
+
+Alternatively you could use the 3.1 branch which is stable. After cloning the demos repo switch to the release_v3.1 branch.
