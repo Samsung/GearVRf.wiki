@@ -97,3 +97,24 @@ Alternatively you could use the 3.1 branch which is stable. After cloning the de
 **14. I am building an app from scratch. How do I add support for GVRF to my app? What are the minimum dependencies?**
 
 We have a bare-bones project that can serve as a reference. See https://github.com/gearvrf/GearVRf-Demos/tree/master/template/GVRFApplication.
+
+**15. My app in the Oculus Store fails to install on Android N devices. I get an UNTRUSTED_APK_ERROR error.**
+
+Oculus doesn't support APK signature scheme v2 yet. It should be disabled if you plan to submit apps to the Oculus store. Android Studio seems to apply the scheme unconditionally. Build from the command line and include the following section in your gradle file:
+
+```
+android {
+    signingConfigs {
+        release {
+            v2SigningEnabled false
+            storeFile file("<full-path-to-your-store-file>")
+            storePassword "<your_store_pwd>"
+            keyAlias "<alias>"
+            keyPassword "<key_pwd>"
+        }
+    }
+    defaultConfig {
+        signingConfig signingConfigs.release
+    }
+}
+```
