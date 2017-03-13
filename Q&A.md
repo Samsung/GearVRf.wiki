@@ -123,3 +123,21 @@ android {
 
 Yes, in your phone's Settings->Applications->Application Manager->Gear VR Service->Manage Storage
 Tab on VR Service Version multiple times until the 'Developer Options' menu appears. Then flick on the 'Developer mode' switch. You may need to do this every time when the phone restarts
+
+**17. How to reduce nausea? **
+
+Maintain a high framerate. 90+.
+
+**18. How many triangles can I display max for a good VR experience with high frame rate? **
+
+On a mobile phone such as Galaxy S6/S7, please keep triangle count in the thousands to tens of thousands range if possible, depending on shader complexities.
+
+**19. What are some graphics performance tips? **
+
+Keep draw calls minimal and relatively cheap pixel shader.
+Keep in mind shadows from shadow map more or less doubles the triangle rendered.
+Use profiler to see if you are really GPU bound. 
+
+**20. Which phones are compatible with GearVR? **
+
+Currently, Samsung Galaxy S6, S6 Edge, S6 Edge+, S7, S7 Edge, S7 Edge+, Note 5.
