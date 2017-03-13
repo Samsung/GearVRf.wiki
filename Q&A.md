@@ -132,12 +132,12 @@ Maintain a high framerate. 90+.
 
 On a mobile phone such as Galaxy S6/S7, please keep triangle count in the thousands to tens of thousands range if possible, depending on shader complexities.
 
-**19. What are some graphics performance tips? **
+**19. What are some graphics performance tips?**
 
 Keep draw calls minimal and relatively cheap pixel shader.
 Keep in mind shadows from shadow map more or less doubles the triangle rendered.
 Use profiler to see if you are really GPU bound. 
 
-**20. Which phones are compatible with GearVR? **
+**20. Which phones are compatible with GearVR?**
 
 Currently, Samsung Galaxy S6, S6 Edge, S6 Edge+, S7, S7 Edge, S7 Edge+, Note 5.
