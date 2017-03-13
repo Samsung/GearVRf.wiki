@@ -118,3 +118,8 @@ android {
     }
 }
 ```
+
+**16. Can you run GearVR app on your phone without GearVR? **
+
+Yes, in your phone's Settings->Applications->Application Manager->Gear VR Service->Manage Storage
+Tab on VR Service Version multiple times until the 'Developer Options' menu appears. Then flick on the 'Developer mode' switch. You may need to do this every time when the phone restarts
