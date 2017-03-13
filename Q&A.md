@@ -119,16 +119,16 @@ android {
 }
 ```
 
-**16. Can you run GearVR app on your phone without GearVR? **
+**16. Can you run GearVR app on your phone without GearVR?**
 
 Yes, in your phone's Settings->Applications->Application Manager->Gear VR Service->Manage Storage
 Tab on VR Service Version multiple times until the 'Developer Options' menu appears. Then flick on the 'Developer mode' switch. You may need to do this every time when the phone restarts
 
-**17. How to reduce nausea? **
+**17. How to reduce nausea?**
 
 Maintain a high framerate. 90+.
 
-**18. How many triangles can I display max for a good VR experience with high frame rate? **
+**18. How many triangles can I display max for a good VR experience with high frame rate?**
 
 On a mobile phone such as Galaxy S6/S7, please keep triangle count in the thousands to tens of thousands range if possible, depending on shader complexities.
 
