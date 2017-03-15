@@ -141,3 +141,7 @@ Use profiler to see if you are really GPU bound.
 **20. Which phones are compatible with GearVR?**
 
 Currently, Samsung Galaxy S6, S6 Edge, S6 Edge+, S7, S7 Edge, S7 Edge+, Note 5.
+
+**21. My app is specifying minSdkVersion and targetSdkVersion of "19" but when I launch the app on an Android N phone, I get a warning dialog about unauthorized access by libvrapiimpl.so. What do I do?**
+
+The only known workaround is to set debuggable to false in the app manifest.
