@@ -119,6 +119,8 @@ android {
 }
 ```
 
+Update: Apparently Android Studio 2.3 just gives the option to disable v2 signing and it all just works.
+
 **16. Can you run GearVR app on your phone without GearVR?**
 
 Yes, in your phone's Settings->Applications->Application Manager->Gear VR Service->Manage Storage
