@@ -6,7 +6,7 @@ Welcome to the GearVRf wiki!
 
 [Lua](Lua)
 
-[Build Tips](Build Tips)
+[Build Tips](Build%20Tips)
 
 [Q&A](Q&A)
 
