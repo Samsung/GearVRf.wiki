@@ -147,3 +147,26 @@ Currently, Samsung Galaxy S6, S6 Edge, S6 Edge+, S7, S7 Edge, S7 Edge+, Note 5.
 **21. My app is specifying minSdkVersion and targetSdkVersion of "19" but when I launch the app on an Android N phone, I get a warning dialog about unauthorized access by libvrapiimpl.so. What do I do?**
 
 The only known workaround is to set debuggable to false in the app manifest.
+
+*22. What are the proguard rules that would work with GVRf?**
+
+This proguard-rules.txt has been verified as working:
+```
+-keep class com.google.** { *; }
+-dontwarn com.google.**
+
+-keep class org.mozilla.** { *; }
+-dontwarn org.mozilla.**
+
+-keep class org.joml.** { *; }
+-dontwarn org.joml.**
+
+-keep class javax.script.** { *; }
+-dontwarn javax.script.**
+
+-keep class com.naef.jnlua.** { *; }
+-dontwarn com.naef.jnlua.**
+
+-keep class org.gearvrf.** { *; }
+-dontwarn org.gearvrf.**
+```
