@@ -8,7 +8,7 @@
 
 3. Go to `GearVRf/GVRf/Extensions/` and execute 
 
-   `./gradlew -Pplatformsdk_support=true platformsdk_support:assembleDebug`
+   `./gradlew platformsdk_support:assembleDebug`
 
 4. This should create the `platformsdk_support-debug.aar` in the `GearVRf-Demos/gearvrf-libs` folder.
 
