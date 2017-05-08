@@ -148,7 +148,7 @@ Currently, Samsung Galaxy S6, S6 Edge, S6 Edge+, S7, S7 Edge, S7 Edge+, Note 5, 
 
 The only known workaround is to set debuggable to false in the app manifest.
 
-*22. What are the proguard rules that would work with GVRf?**
+**22. What are the proguard rules that would work with GVRf?**
 
 This proguard-rules.txt has been verified as working:
 ```
