@@ -92,7 +92,7 @@ android {
 
 The master branch is subject to frequent improvements. We push updated framework snapshots to the maven repo we use but due to the gradle's caching you are most likely using outdated snapshot. Please pass the ``--refresh-dependencies`` argument to gradlew if you are building from the command line. Or you can just delete the gradle cache via ``rm -rf ~/.gradle/caches/``.
 
-Alternatively you could use the 3.1 branch which is stable. After cloning the demos repo switch to the release_v3.1 branch.
+Alternatively you could use the 3.2 branch which is stable. After cloning the demos repo switch to the release_v3.2 branch.
 
 **14. I am building an app from scratch. How do I add support for GVRF to my app? What are the minimum dependencies?**
 
@@ -142,7 +142,7 @@ Use profiler to see if you are really GPU bound.
 
 **20. Which phones are compatible with GearVR?**
 
-Currently, Samsung Galaxy S6, S6 Edge, S6 Edge+, S7, S7 Edge, S7 Edge+, Note 5.
+Currently, Samsung Galaxy S6, S6 Edge, S6 Edge+, S7, S7 Edge, S7 Edge+, Note 5, S8 and S8+.
 
 **21. My app is specifying minSdkVersion and targetSdkVersion of "19" but when I launch the app on an Android N phone, I get a warning dialog about unauthorized access by libvrapiimpl.so. What do I do?**
 
