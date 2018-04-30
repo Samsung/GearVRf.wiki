@@ -170,3 +170,15 @@ This proguard-rules.txt has been verified as working:
 -keep class org.gearvrf.** { *; }
 -dontwarn org.gearvrf.**
 ```
+
+**23. Is there any way to show only one camera and it is full screen?**
+
+We have a monoscopic backend that does that. You build.gradle dependencies should include the monoscopic backend in addition to the other GVRf dependencies:
+
+```
+dependencies {
+    compile "org.gearvrf:backend_monoscopic:$gearvrfVersion"
+}
+```
+
+Do not add dependencies to the other supported backends.
